@@ -1,0 +1,14 @@
+.env
+.pytest_cache/
+__pycache__/    
+*.pyc
+*.pyo
+.DS_Store
+.idea/
+.vscode/
+*.env.example
+.env.*
+*.egg-info/
+dist/
+build/
+docs/service_account.json
